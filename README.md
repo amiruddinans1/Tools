@@ -1,7 +1,7 @@
 # Tools
 How to Activate Windows / Office?
 
-Method - PowerShell (Windows 8 and later) ❤️
+Method 1 - PowerShell (Windows 8 and later) ❤️
 1. Open PowerShell
    To do that, press the Windows key + X , then select PowerShell or Terminal.
 2. Copy and paste the code below, then press enter.
@@ -26,7 +26,7 @@ Injoy the full version and activated version of Windows.
 
 Method 2 - Traditional (Windows Vista and later)
 
-    Download the script:
+   Download the script: from Releases Section
         MAS_AIO.cmd (Direct script)
         MAS_AIO.zip (If the direct script is blocked by your browser)
     Run the MAS_AIO.cmd file.
