@@ -23,3 +23,11 @@ If it says " Windows in Notification Mode "
 Then you need to activate windows using above method.
 If it says Windows is permanentaly activated then you need not to worry.
 Injoy the full version and activated version of Windows.
+
+Method 2 - Traditional (Windows Vista and later)
+
+    Download the script:
+        MAS_AIO.cmd (Direct script)
+        MAS_AIO.zip (If the direct script is blocked by your browser)
+    Run the MAS_AIO.cmd file.
+    In the menu that appears, type the number corresponding to one of the Green options.
